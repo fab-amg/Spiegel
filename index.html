@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-fixed-variant": "#5e4200",
+              "tertiary": "#346385",
+              "on-primary-container": "#473100",
+              "inverse-surface": "#32302b",
+              "on-surface-variant": "#4f4537",
+              "on-background": "#1d1c17",
+              "inverse-primary": "#f2be5e",
+              "error-container": "#ffdad6",
+              "tertiary-fixed-dim": "#9ecbf3",
+              "surface-variant": "#e7e2da",
+              "surface-dim": "#ded9d2",
+              "secondary-fixed": "#d6e3f9",
+              "surface-container-lowest": "#ffffff",
+              "on-error-container": "#93000a",
+              "on-primary": "#ffffff",
+              "primary": "#7c5800",
+              "on-surface": "#1d1c17",
+              "on-secondary-container": "#586578",
+              "secondary-fixed-dim": "#bac7dd",
+              "primary-fixed-dim": "#f2be5e",
+              "outline": "#817565",
+              "on-secondary-fixed": "#0f1c2c",
+              "inverse-on-surface": "#f5f0e8",
+              "surface-container-high": "#ece8e0",
+              "outline-variant": "#d3c5b1",
+              "on-tertiary-fixed": "#001e30",
+              "surface-container": "#f2ede5",
+              "background": "#fef9f1",
+              "secondary": "#525f71",
+              "tertiary-container": "#75a2c8",
+              "secondary-container": "#d6e3f9",
+              "on-primary-fixed": "#271900",
+              "primary-container": "#c5963a",
+              "on-tertiary": "#ffffff",
+              "on-tertiary-fixed-variant": "#174b6c",
+              "surface-container-low": "#f8f3eb",
+              "on-error": "#ffffff",
+              "tertiary-fixed": "#cbe6ff",
+              "on-secondary": "#ffffff",
+              "on-tertiary-container": "#003857",
+              "error": "#ba1a1a",
+              "on-secondary-fixed-variant": "#3b4859",
+              "surface-bright": "#fef9f1",
+              "surface-tint": "#7c5800",
+              "surface-container-highest": "#e7e2da",
+              "surface": "#fef9f1",
+              "primary-fixed": "#ffdea8"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .serif-font { font-family: 'Noto Serif', serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<nav class="fixed top-0 z-50 w-full bg-[#fef9f1]/90 backdrop-blur-md shadow-sm flex justify-between items-center px-8 py-6 max-w-screen-2xl mx-auto left-1/2 -translate-x-1/2">
+<div class="text-2xl font-serif font-bold text-[#4f4537] tracking-tighter">De Silveren Spiegel</div>
+<div class="hidden md:flex items-center space-x-12">
+<a class="font-serif italic text-lg tracking-tight text-[#7c5800] border-b border-[#c5963a]/30 hover:text-[#7c5800] transition-all duration-500 ease-in-out" href="#menu">Menu</a>
+<a class="font-serif italic text-lg tracking-tight text-[#4f4537] opacity-80 hover:text-[#7c5800] transition-all duration-500 ease-in-out" href="#about">About</a>
+<a class="font-serif italic text-lg tracking-tight text-[#4f4537] opacity-80 hover:text-[#7c5800] transition-all duration-500 ease-in-out" href="#history">History</a>
+<a class="font-serif italic text-lg tracking-tight text-[#4f4537] opacity-80 hover:text-[#7c5800] transition-all duration-500 ease-in-out" href="#gallery">Gallery</a>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-6 py-2.5 text-sm font-medium tracking-widest uppercase rounded-sm shadow-sm active:scale-95 transition-transform duration-200 cursor-pointer" onclick="window.location.href='#reservations'">
+            Reserve Your Table
+        </button>
+</nav>
+<main class="pt-32 pb-20">
+<!-- Hero Header -->
+<header class="max-w-screen-xl mx-auto px-8 mb-24 text-center" id="about">
+<span class="text-primary font-label text-sm tracking-[0.3em] uppercase mb-4 block">Spring / Summer 2024</span>
+<h1 class="text-6xl md:text-8xl text-on-surface font-headline font-bold tracking-tighter mb-8 leading-[0.9]">Seasonal Tasting <br/><span class="italic font-normal text-on-surface-variant">Experiences</span></h1>
+<p class="max-w-2xl mx-auto text-on-surface-variant text-lg leading-relaxed">Dutch heritage meets contemporary artistry. Explore our curated selections crafted by Chef Yves van der Hoff, celebrating the finest ingredients from the polders and the North Sea.</p>
+</header>
+<!-- Dinner Experiences Section -->
+<section class="max-w-screen-2xl mx-auto px-8 mb-32" id="menu">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<div class="lg:col-span-5 space-y-12">
+<div class="border-l-2 border-primary-container pl-8">
+<h2 class="text-4xl font-headline mb-4">Dinner Experiences</h2>
+<p class="text-on-surface-variant leading-relaxed mb-8">Our signature menus are designed as a chronological journey through flavors, textures, and Dutch culinary history.</p>
+</div>
+<!-- Pricing Bento -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="p-8 bg-surface-container-low rounded-sm border-b-2 border-transparent hover:border-primary-container transition-colors group cursor-pointer">
+<h3 class="font-headline text-2xl mb-2">5 Courses</h3>
+<p class="text-primary font-bold text-lg mb-4">€ 115</p>
+<p class="text-sm text-on-surface-variant opacity-80">A balanced introduction to our seasonal highlights.</p>
+</div>
+<div class="p-8 bg-surface-container-low rounded-sm border-b-2 border-transparent hover:border-primary-container transition-colors group cursor-pointer">
+<h3 class="font-headline text-2xl mb-2">6 Courses</h3>
+<p class="text-primary font-bold text-lg mb-4">€ 130</p>
+<p class="text-sm text-on-surface-variant opacity-80">Extended storytelling with an additional signature appetizer.</p>
+</div>
+<div class="p-8 bg-surface-container-low rounded-sm border-b-2 border-transparent hover:border-primary-container transition-colors group cursor-pointer">
+<h3 class="font-headline text-2xl mb-2">7 Courses</h3>
+<p class="text-primary font-bold text-lg mb-4">€ 145</p>
+<p class="text-sm text-on-surface-variant opacity-80">Our most requested journey, including the North Sea catch.</p>
+</div>
+<div class="p-8 bg-surface-container-low rounded-sm border-b-2 border-transparent hover:border-primary-container transition-colors group cursor-pointer">
+<h3 class="font-headline text-2xl mb-2">8 Courses</h3>
+<p class="text-primary font-bold text-lg mb-4">€ 160</p>
+<p class="text-sm text-on-surface-variant opacity-80">The complete Silveren Spiegel experience with chef surprises.</p>
+</div>
+</div>
+</div>
+<!-- Signature Image -->
+<div class="lg:col-span-7 h-[700px] relative overflow-hidden rounded-sm group">
+<img alt="Plating" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="close-up of a sophisticated fine dining dish with vibrant green herbs and delicate seafood on a textured ceramic plate with dramatic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4rkjKZqRWLKsRZla-R7RNSDuTIL1GZ9_1IiN-eD2pysq3VGHZvIBeMEWfLoMZtV9Yg2JgLI-QKyo6FMX9v1g8pDgxNcPIYqzQfztWRq_Ru4BRFdZNzjBlOuN45B7nus5HtYgw3Ksdq-T6B9GAEJIfDg5YiAqOlp5RTovESBjFnEA6L_6t3iO3Lt49y95Jjd5kNk1UtQnhBL8ycyQutE6Q0_mXk5GRzcKvi6BdNRRvS3phmQllFMc5IGhQ0WGTasfmomW6GVilaVk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 to-transparent flex flex-col justify-end p-12">
+<span class="text-white/80 font-label tracking-widest uppercase text-xs mb-2">Featured Dish</span>
+<h4 class="text-white text-3xl font-headline italic">North Sea Lobster &amp; Verjus</h4>
+</div>
+</div>
+</div>
+</section>
+<!-- Signature Dishes Gallery -->
+<section class="bg-surface-container-low py-32 mb-32" id="gallery">
+<div class="max-w-screen-xl mx-auto px-8">
+<div class="text-center mb-20">
+<h2 class="text-5xl font-headline mb-4">The Signatures</h2>
+<p class="text-on-surface-variant max-w-xl mx-auto">Individual highlights that define our philosophy of elegance and seasonal purity.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<!-- Trout -->
+<div class="space-y-6">
+<div class="aspect-[4/5] bg-surface rounded-sm overflow-hidden">
+<img alt="Trout" class="w-full h-full object-cover" data-alt="exquisite plate of smoked trout with dill oil and microgreens on a white artisanal plate in soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnfl_OEE0RtglqamOnfwi53UIa59kq3sLGIlQkibJj0wpmICeUP3AwLfG6pFlElxqZquwftrEXuro2WOHwP6TMpXmMjrx0nqh03sZ670fA2a4qxNB1fqjfPnAjSib6fCnN8fHRWvQOsGScaAfPm7efJPHmxkGmiOBI9vhPwBTykZJ3IszRIJmQrzS0WhvHT15ag2lY98IitP_h_H29BGOl9fu9dkV08OncWO-VzGxDuHkjnEYvLdmu9zHQKXcLZ-otHyyy9I64ThQ"/>
+</div>
+<div>
+<h3 class="text-2xl font-headline mb-2">Veluwe Trout</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Lightly smoked Veluwe trout with cucumber, buttermilk, and a hint of dill oil.</p>
+</div>
+</div>
+<!-- Asparagus -->
+<div class="space-y-6 md:mt-12">
+<div class="aspect-[4/5] bg-surface rounded-sm overflow-hidden">
+<img alt="Asparagus" class="w-full h-full object-cover" data-alt="premium white asparagus spears served with a silky hollandaise sauce and toasted hazelnut garnish on a luxury stone plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlotz1URFj50SxaZwVQsLf0rIUG6r_tOupJrNbeIAPAQmludH1_7pkT9nr5kRdAk7IzzItyY0jpboY6WzSivhucfehIj-vpINlGFRr1sVaSVWX1HE-3nuJMZMHTR6_O4soKcW1Vz6YVeE-YFgEHqprbUaUAO5W_nLyNueZUG-1T7nlUVr1SRBbDyntt-eXi9nGOBGZTR-JThv91ho0giM-ENfykXeLnA-QuhCSpRNhCPfuI6yqDwIsUTqLpydZKTFdMFvKIojDrdE"/>
+</div>
+<div>
+<h3 class="text-2xl font-headline mb-2">White Asparagus</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">The 'White Gold' of the Netherlands, served with organic egg yolk, parsley, and brown butter.</p>
+</div>
+</div>
+<!-- Lobster -->
+<div class="space-y-6">
+<div class="aspect-[4/5] bg-surface rounded-sm overflow-hidden">
+<img alt="Lobster" class="w-full h-full object-cover" data-alt="gourmet lobster tail dish with coral foam and edible flowers artistically arranged on a dark plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDW4zQ6UJUngnYfee3Ky3zF_q-vcLHAvjCeJDUVGlBE6JVvJFes4ZST0IDVrVWT20U1btWyvjZTjZU4i75RDqyFgixrwn3VKHUyVGHKnREIIjL9EFvTKjASF5HIWUYNzew5PTsL_7_VP6YYlJ6qTLavppfw_jRT0YPMf3ahwEvvp2zj3UnooPidKSdXiPmg5PfYP0gHSha5xeAL51YRKr8N_WJUk0zESQyiEVusUWSDCmAeFSat6Bvt9Y7EvwnoJGkfF5DlqKgnxww"/>
+</div>
+<div>
+<h3 class="text-2xl font-headline mb-2">Oosterschelde Lobster</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Poached lobster tail with fermented carrot, ginger, and a refined lobster bisque.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Wine Pairings Section -->
+<section class="max-w-screen-xl mx-auto px-8 mb-32">
+<div class="bg-inverse-surface text-inverse-on-surface p-16 md:p-24 relative overflow-hidden rounded-sm">
+<!-- Background Accent -->
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-10 pointer-events-none">
+<img class="w-full h-full object-cover" data-alt="blurry background of a wine cellar with rows of bottles and warm glowing lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDd5nDerm-_3pTlagAuB195NenMvZBT5744TmmGT4efoMgflKaNoNcVyFLJDrG3bHOCZsDQ2FjHjDdlqgMzmNlmDSJQIpJHiDOMX-kwOpHyhaSdalDYa4DHqRx0aeCShwPhgsMtcSlbT9yZ74SIDPTApORDSxciNdrKdl673n2XzZe0HKOPIjF7C3fcL-VdGu9BXyqdKALxWgV0LcKv70QAI0ObJYhZc7b_5o_XoqUXk153MyttAJfX1il-KrWOslJqcgPAgOcddc8"/>
+</div>
+<div class="relative z-10 max-w-2xl">
+<span class="text-primary-container font-label text-sm tracking-widest uppercase mb-4 block">The Cellar Selection</span>
+<h2 class="text-5xl font-headline mb-8">Sommelier Pairings</h2>
+<p class="text-surface-variant mb-12 text-lg italic leading-relaxed">Enhance your menu with our curated selection of European wines, specifically chosen to complement the mineral and earthy notes of our seasonal dishes.</p>
+<div class="space-y-8">
+<div class="flex justify-between items-end border-b border-outline-variant/20 pb-4">
+<div>
+<h4 class="font-headline text-xl">5 &amp; 6 Courses Pairing</h4>
+<p class="text-sm opacity-70">A journey through classic terroirs</p>
+</div>
+<span class="text-primary-container font-bold text-xl">€ 79.50</span>
+</div>
+<div class="flex justify-between items-end border-b border-outline-variant/20 pb-4">
+<div>
+<h4 class="font-headline text-xl">7 &amp; 8 Courses Pairing</h4>
+<p class="text-sm opacity-70">Rare vintages and exclusive labels</p>
+</div>
+<span class="text-primary-container font-bold text-xl">€ 109.50</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Lunch & Vegetarian Row -->
+<section class="max-w-screen-xl mx-auto px-8 grid grid-cols-1 md:grid-cols-2 gap-20 mb-32">
+<!-- Lunch Menu -->
+<div>
+<div class="flex items-center space-x-4 mb-8">
+<h2 class="text-4xl font-headline">Lunch Menu</h2>
+<span class="bg-tertiary/10 text-tertiary text-[10px] px-3 py-1 font-label tracking-tighter rounded-full uppercase">Fri - Sat Only</span>
+</div>
+<p class="text-on-surface-variant mb-10 leading-relaxed">A refined midday escape. Perfectly paced for a leisurely weekend afternoon overlooking the canal.</p>
+<div class="space-y-8">
+<div class="p-6 bg-surface-container rounded-sm flex justify-between items-center group cursor-default cursor-pointer">
+<div>
+<h4 class="font-headline text-xl group-hover:text-primary transition-colors">4 Courses</h4>
+<p class="text-xs text-on-surface-variant opacity-70 mt-1">Available 12:00 - 14:30</p>
+</div>
+<span class="text-2xl font-serif">€ 79</span>
+</div>
+<div class="p-6 bg-surface-container rounded-sm flex justify-between items-center group cursor-default cursor-pointer">
+<div>
+<h4 class="font-headline text-xl group-hover:text-primary transition-colors">5 Courses</h4>
+<p class="text-xs text-on-surface-variant opacity-70 mt-1">The complete lunch experience</p>
+</div>
+<span class="text-2xl font-serif">€ 89</span>
+</div>
+</div>
+</div>
+<!-- Vegetarian -->
+<div>
+<h2 class="text-4xl font-headline mb-8">Vegetarian Options</h2>
+<p class="text-on-surface-variant mb-10 leading-relaxed">Celebrating the Dutch garden. Our vegetable-forward menus receive the same level of complexity and attention as our signature tiers.</p>
+<div class="border border-outline-variant/30 p-10 space-y-6">
+<div class="flex items-start space-x-4">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">eco</span>
+<div>
+<h4 class="font-headline text-xl mb-2">Plant-Based Journey</h4>
+<p class="text-sm text-on-surface-variant leading-relaxed">Available in 5, 6, 7, or 8 courses at the standard pricing. Please request our 'Green Menu' upon reservation.</p>
+</div>
+</div>
+<div class="pt-6 border-t border-outline-variant/10">
+<p class="text-xs italic text-on-surface-variant opacity-80">"The Salted Beetroot with smoked goat cheese and walnuts remains a seasonal favorite."</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Michelin Special Section -->
+<section class="max-w-screen-2xl mx-auto px-8 mb-20" id="reservations">
+<div class="bg-[#fef9f1] border-2 border-primary-container/20 p-12 md:p-20 text-center relative">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-surface px-6 py-2">
+<span class="material-symbols-outlined text-primary text-3xl">star</span>
+</div>
+<h2 class="text-4xl md:text-6xl font-headline mb-6">Silver &amp; Golden Special</h2>
+<p class="text-primary font-label tracking-widest uppercase text-sm mb-10">The Ultimate Michelin-Standard Package</p>
+<div class="max-w-3xl mx-auto space-y-6 mb-12">
+<p class="text-xl text-on-surface-variant leading-relaxed italic font-serif">A curated evening of absolute luxury. Includes an 8-course tasting menu, premium wine pairing, house-filtered water, and artisanal coffee or tea with homemade friandises.</p>
+</div>
+<div class="inline-flex flex-col items-center">
+<span class="text-5xl font-serif font-bold text-primary mb-2">€ 280</span>
+<span class="text-xs text-on-surface-variant opacity-60 uppercase tracking-widest">Per Guest • All Inclusive</span>
+</div>
+<div class="mt-12">
+<button class="px-12 py-4 bg-primary text-on-primary font-label tracking-widest uppercase text-xs hover:bg-on-primary-fixed-variant transition-colors duration-300 cursor-pointer hover:scale-105 active:scale-95 transition-all" onclick="alert('Redirecting to reservation system...')">
+                        Book This Experience
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f8f3eb] w-full mt-20 border-t border-outline-variant/10">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-12 py-20 max-w-screen-2xl mx-auto">
+<div class="space-y-6">
+<div class="font-serif text-xl text-[#4f4537]">De Silveren Spiegel</div>
+<p class="font-sans text-sm tracking-wide leading-relaxed text-[#4f4537] opacity-70">
+                    © De Silveren Spiegel Amsterdam.<br/>
+                    Kattengat 4-6, 1012 SZ Amsterdam.<br/>
+                    +31 (0) 20 624 65 89
+                </p>
+</div>
+<div class="space-y-4">
+<h4 class="font-serif text-[#7c5800] uppercase text-xs tracking-[0.2em] mb-6">Explore</h4>
+<ul class="space-y-3">
+<li><a class="font-sans text-sm tracking-wide text-[#4f4537] opacity-70 hover:opacity-100 hover:text-[#c5963a] transition-all duration-300" href="#">Opening Hours</a></li>
+<li><a class="font-sans text-sm tracking-wide text-[#4f4537] opacity-70 hover:opacity-100 hover:text-[#c5963a] transition-all duration-300" href="#history" id="history-link">Our History</a></li>
+<li><a class="font-sans text-sm tracking-wide text-[#4f4537] opacity-70 hover:opacity-100 hover:text-[#c5963a] transition-all duration-300" href="#">Reservations</a></li>
+<li><a class="font-sans text-sm tracking-wide text-[#4f4537] opacity-70 hover:opacity-100 hover:text-[#c5963a] transition-all duration-300" href="#">Press &amp; Awards</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-serif text-[#7c5800] uppercase text-xs tracking-[0.2em] mb-6">Connect</h4>
+<div class="flex space-x-6">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform">share</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform">mail</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform">location_on</span>
+</div>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile) -->
+<div class="fixed bottom-0 left-0 w-full flex justify-center items-center md:hidden bg-gradient-to-r from-[#7c5800] to-[#c5963a] h-16 z-50 shadow-2xl shadow-black/20">
+<a class="flex items-center justify-center space-x-2 text-white w-full h-full active:scale-95 duration-150 brightness-110 cursor-pointer" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="font-serif font-bold tracking-widest uppercase text-xs">Reserve Now</span>
+</a>
+</div>
+</body></html>
